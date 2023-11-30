@@ -1,1 +1,1 @@
-[Diagram](E:\Download\ERD_Diagram (1).webp)
+![Diagram](https://github.com/LinhNguyen2606/javascript-training/assets/91473355/d980d53a-55f4-4580-84f6-13abbd8ca8b4)
