@@ -1,1 +1,1 @@
-![Diagram](https://github.com/LinhNguyen2606/javascript-training/assets/91473355/d980d53a-55f4-4580-84f6-13abbd8ca8b4)
+![Diagram](https://github.com/LinhNguyen2606/javascript-training/assets/91473355/14139d2f-6fd5-4199-8289-f4830f8f6d20)
